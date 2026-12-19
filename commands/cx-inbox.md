@@ -77,9 +77,9 @@ disable-model-invocation: true
    | 3 | Old reminder | Auto | 🗑️ Discard | — |
    | 4 | Standup notes | Auto | 📁 File (meeting) | 🔒 20_Journal |
 
-   Any destination in a **read-only zone** (`20_Journal`, `50_Finance`) must carry the `🔒` marker.
-   These are never auto-filed — they require the user's explicit approval, per
-   `KB/99_System/vault-manual.md`.
+   Any destination in a **read-only zone** (`20_Journal`) must carry the `🔒` marker.
+   Notes are never auto-filed there — that requires the user's explicit approval, per
+   `KB/99_System/conventions.md`.
    ```
 
    - For Tier 2 notes, include a brief rationale (1 sentence)

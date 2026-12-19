@@ -25,7 +25,7 @@
 ## Logical Folder Map
 
 Skills reference logical names; the contract resolves them to folders under `vault_root`.
-Sub-locations use `/` (e.g. `{knowledge}/jobs` → `40_Knowledge/jobs`).
+Sub-locations use `/` (e.g. `{knowledge}/people` → `40_Knowledge/people`).
 
 | Logical | Folder | Writable |
 |---|---|---|
@@ -34,16 +34,15 @@ Sub-locations use `/` (e.g. `{knowledge}/jobs` → `40_Knowledge/jobs`).
 | `journal` | `20_Journal` | **read-only** |
 | `ideas` | `30_Ideas` | yes |
 | `knowledge` | `40_Knowledge` | yes |
-| `finance` | `50_Finance` | **read-only** |
 | `system` | `99_System` | yes |
 
 ## Read-Only Zones
 
-- **`read_only`**: `20_Journal`, `50_Finance`
+- **`read_only`**: `20_Journal`
 - **Reads** are always allowed.
-- **Writes are forbidden by default** — a skill must never write to these folders on its own
+- **Writes are forbidden by default** — a skill must never write there on its own
   initiative. The **only** exception is **explicit user instruction**: the destination is shown to
-  the user and approved first (per `KB/99_System/vault-manual.md`).
+  the user and approved first (folder rules: `{vault_root}\99_System\conventions.md`).
 - When presenting proposed actions for approval, mark any read-only destination with `🔒` so it
   cannot be rubber-stamped inside a batch.
 - Approval is per-operation, per-session — it never carries forward.
